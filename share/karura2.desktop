@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Karura 2
+Comment=Remap the Redragon Karura 2's keys, per app
+Comment[pt_BR]=Remapeie as teclas do Redragon Karura 2, por app
+Comment[pt]=Remapeie as teclas do Redragon Karura 2, por app
+Exec=karura2 open
+Icon=karura2
+Terminal=false
+Categories=Utility;Settings;HardwareSettings;
+Keywords=keyboard;remap;keys;redragon;teclado;
+StartupWMClass=karura2

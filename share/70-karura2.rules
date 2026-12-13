@@ -1,0 +1,4 @@
+# Redragon K502 Karura 2: lets the person at the seat read the keyboard,
+# so karura2 can remap it without root, and make its virtual keyboard.
+SUBSYSTEM=="input", KERNEL=="event*", ATTRS{idVendor}=="0c45", ATTRS{idProduct}=="7603", TAG+="uaccess"
+SUBSYSTEM=="misc", KERNEL=="uinput", OPTIONS+="static_node=uinput", TAG+="uaccess"

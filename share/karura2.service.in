@@ -1,0 +1,14 @@
+[Unit]
+Description=Karura 2 key remapping
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=@KARURA2_BINARY@ daemon
+# Both Ctrl keys and Esc stop it with exit 0, and that stays stopped until
+# the next login or `systemctl --user start karura2`.
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=graphical-session.target
